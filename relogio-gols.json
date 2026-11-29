@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:40:12.700556+00:00",
+  "fetchedAt": "2026-11-29T23:58:02.284948+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "sourceId": "124",
-      "completed": 10
+      "completed": 11
     },
     {
       "id": 986778361,
@@ -44,7 +44,7 @@
       "id": 3095395780,
       "name": "Bayer Leverkusen",
       "sourceId": "131",
-      "completed": 10
+      "completed": 11
     },
     {
       "id": 2020950542,
@@ -56,6 +56,12 @@
       "id": 526996100,
       "name": "Eintracht Frankfurt",
       "sourceId": "125",
+      "completed": 11
+    },
+    {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "sourceId": "3841",
       "completed": 11
     },
     {
@@ -95,16 +101,10 @@
       "completed": 11
     },
     {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "sourceId": "3841",
-      "completed": 10
-    },
-    {
       "id": 2663392116,
       "name": "TSG Hoffenheim",
       "sourceId": "7911",
-      "completed": 10
+      "completed": 11
     },
     {
       "id": 2744851940,
@@ -2961,8 +2961,67 @@
       ],
       "firstScorer": 124371916,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884725",
+      "date": "2026-11-29T16:30Z",
+      "home": 2663392116,
+      "away": 1882370810,
+      "hg": 0,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 1882370810,
+          "minute": "12",
+          "bin": 0
+        },
+        {
+          "team": 1882370810,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 1882370810,
+          "minute": "34",
+          "bin": 2
+        },
+        {
+          "team": 1882370810,
+          "minute": "45+7",
+          "bin": 3
+        }
+      ],
+      "firstScorer": 1882370810,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884727",
+      "date": "2026-11-29T18:30Z",
+      "home": 1809002223,
+      "away": 3095395780,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1809002223,
+          "minute": "8",
+          "bin": 0
+        },
+        {
+          "team": 3095395780,
+          "minute": "69",
+          "bin": 5
+        },
+        {
+          "team": 3095395780,
+          "minute": "80",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1809002223,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 97,
+  "completedMatches": 99,
   "excluded": []
 }

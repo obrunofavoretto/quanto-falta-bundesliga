@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:40:12.700556+00:00",
+  "fetchedAt": "2026-11-29T23:58:02.284948+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -11,9 +11,9 @@
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "points": 24,
-      "played": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
+      "played": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 9,
       "position": 1,
       "sourceId": "124"
     },
@@ -50,10 +50,10 @@
     {
       "id": 3095395780,
       "name": "Bayer Leverkusen",
-      "points": 19,
-      "played": 10,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
+      "points": 22,
+      "played": 11,
+      "goalsFor": 26,
+      "goalsAgainst": 18,
       "position": 5,
       "sourceId": "131"
     },
@@ -78,13 +78,23 @@
       "sourceId": "125"
     },
     {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "points": 15,
+      "played": 11,
+      "goalsFor": 27,
+      "goalsAgainst": 21,
+      "position": 8,
+      "sourceId": "3841"
+    },
+    {
       "id": 1136578140,
       "name": "VfB Stuttgart",
       "points": 14,
       "played": 11,
       "goalsFor": 17,
       "goalsAgainst": 17,
-      "position": 8,
+      "position": 9,
       "sourceId": "134"
     },
     {
@@ -94,7 +104,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 15,
-      "position": 9,
+      "position": 10,
       "sourceId": "122"
     },
     {
@@ -104,7 +114,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "position": 10,
+      "position": 11,
       "sourceId": "3307"
     },
     {
@@ -114,7 +124,7 @@
       "played": 11,
       "goalsFor": 21,
       "goalsAgainst": 23,
-      "position": 11,
+      "position": 12,
       "sourceId": "2950"
     },
     {
@@ -124,7 +134,7 @@
       "played": 11,
       "goalsFor": 17,
       "goalsAgainst": 24,
-      "position": 12,
+      "position": 13,
       "sourceId": "10388"
     },
     {
@@ -134,26 +144,16 @@
       "played": 11,
       "goalsFor": 10,
       "goalsAgainst": 24,
-      "position": 13,
-      "sourceId": "127"
-    },
-    {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "points": 12,
-      "played": 10,
-      "goalsFor": 23,
-      "goalsAgainst": 21,
       "position": 14,
-      "sourceId": "3841"
+      "sourceId": "127"
     },
     {
       "id": 2663392116,
       "name": "TSG Hoffenheim",
       "points": 12,
-      "played": 10,
+      "played": 11,
       "goalsFor": 16,
-      "goalsAgainst": 18,
+      "goalsAgainst": 22,
       "position": 15,
       "sourceId": "7911"
     },

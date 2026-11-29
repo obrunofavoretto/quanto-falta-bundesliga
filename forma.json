@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:40:12.700556+00:00",
+  "fetchedAt": "2026-11-29T23:58:02.284948+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -10,11 +10,24 @@
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "points": 24,
-      "played": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
+      "played": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 9,
       "position": 1,
       "recent": [
+        {
+          "id": "401884727",
+          "date": 1795977000000,
+          "home": "Borussia Dortmund",
+          "away": "Bayer Leverkusen",
+          "hg": 1,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Bayer Leverkusen",
+          "venue": "Casa",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884731",
           "date": 1795271400000,
@@ -131,23 +144,10 @@
           "venue": "Fora",
           "score": "3–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884816",
-          "date": 1788021000000,
-          "home": "Borussia Dortmund",
-          "away": "Hamburger SV",
-          "hg": 2,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Hamburger SV",
-          "venue": "Casa",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884731",
-      "lastMatchDate": 1795271400000,
+      "lastMatchId": "401884727",
+      "lastMatchDate": 1795977000000,
       "sourceId": "124"
     },
     {
@@ -585,12 +585,25 @@
     {
       "id": 3095395780,
       "name": "Bayer Leverkusen",
-      "points": 19,
-      "played": 10,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
+      "points": 22,
+      "played": 11,
+      "goalsFor": 26,
+      "goalsAgainst": 18,
       "position": 5,
       "recent": [
+        {
+          "id": "401884727",
+          "date": 1795977000000,
+          "home": "Borussia Dortmund",
+          "away": "Bayer Leverkusen",
+          "hg": 1,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Borussia Dortmund",
+          "venue": "Fora",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884735",
           "date": 1795271400000,
@@ -707,23 +720,10 @@
           "venue": "Casa",
           "score": "4–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884809",
-          "date": 1788010200000,
-          "home": "SV Elversberg",
-          "away": "Bayer Leverkusen",
-          "hg": 3,
-          "ag": 2,
-          "points": 0,
-          "opponent": "SV Elversberg",
-          "venue": "Fora",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884735",
-      "lastMatchDate": 1795271400000,
+      "lastMatchId": "401884727",
+      "lastMatchDate": 1795977000000,
       "sourceId": "131"
     },
     {
@@ -1015,13 +1015,157 @@
       "sourceId": "125"
     },
     {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "points": 15,
+      "played": 11,
+      "goalsFor": 27,
+      "goalsAgainst": 21,
+      "position": 8,
+      "recent": [
+        {
+          "id": "401884725",
+          "date": 1795969800000,
+          "home": "TSG Hoffenheim",
+          "away": "FC Augsburg",
+          "hg": 0,
+          "ag": 4,
+          "points": 3,
+          "opponent": "TSG Hoffenheim",
+          "venue": "Fora",
+          "score": "4–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884733",
+          "date": 1795357800000,
+          "home": "FC Augsburg",
+          "away": "Mainz 05",
+          "hg": 3,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Mainz 05",
+          "venue": "Casa",
+          "score": "3–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884744",
+          "date": 1794061800000,
+          "home": "RB Leipzig",
+          "away": "FC Augsburg",
+          "hg": 5,
+          "ag": 2,
+          "points": 0,
+          "opponent": "RB Leipzig",
+          "venue": "Fora",
+          "score": "2–5",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884751",
+          "date": 1793457000000,
+          "home": "FC Augsburg",
+          "away": "SC Freiburg",
+          "hg": 1,
+          "ag": 2,
+          "points": 0,
+          "opponent": "SC Freiburg",
+          "venue": "Casa",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884758",
+          "date": 1792848600000,
+          "home": "FC Augsburg",
+          "away": "Union Berlin",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Union Berlin",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884764",
+          "date": 1792243800000,
+          "home": "SV Elversberg",
+          "away": "FC Augsburg",
+          "hg": 4,
+          "ag": 3,
+          "points": 0,
+          "opponent": "SV Elversberg",
+          "venue": "Fora",
+          "score": "3–4",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884777",
+          "date": 1791639000000,
+          "home": "FC Augsburg",
+          "away": "Bayern Munich",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Bayern Munich",
+          "venue": "Casa",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884784",
+          "date": 1789824600000,
+          "home": "Werder Bremen",
+          "away": "FC Augsburg",
+          "hg": 3,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Werder Bremen",
+          "venue": "Fora",
+          "score": "2–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884795",
+          "date": 1789219800000,
+          "home": "FC Augsburg",
+          "away": "Bayer Leverkusen",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Bayer Leverkusen",
+          "venue": "Casa",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884805",
+          "date": 1788708600000,
+          "home": "Eintracht Frankfurt",
+          "away": "FC Augsburg",
+          "hg": 1,
+          "ag": 4,
+          "points": 3,
+          "opponent": "Eintracht Frankfurt",
+          "venue": "Fora",
+          "score": "4–1",
+          "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401884725",
+      "lastMatchDate": 1795969800000,
+      "sourceId": "3841"
+    },
+    {
       "id": 1136578140,
       "name": "VfB Stuttgart",
       "points": 14,
       "played": 11,
       "goalsFor": 17,
       "goalsAgainst": 17,
-      "position": 8,
+      "position": 9,
       "recent": [
         {
           "id": "401884726",
@@ -1165,7 +1309,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 15,
-      "position": 9,
+      "position": 10,
       "recent": [
         {
           "id": "401884721",
@@ -1309,7 +1453,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "position": 10,
+      "position": 11,
       "recent": [
         {
           "id": "401884719",
@@ -1453,7 +1597,7 @@
       "played": 11,
       "goalsFor": 21,
       "goalsAgainst": 23,
-      "position": 11,
+      "position": 12,
       "recent": [
         {
           "id": "401884723",
@@ -1597,7 +1741,7 @@
       "played": 11,
       "goalsFor": 17,
       "goalsAgainst": 24,
-      "position": 12,
+      "position": 13,
       "recent": [
         {
           "id": "401884721",
@@ -1741,7 +1885,7 @@
       "played": 11,
       "goalsFor": 10,
       "goalsAgainst": 24,
-      "position": 13,
+      "position": 14,
       "recent": [
         {
           "id": "401884722",
@@ -1879,158 +2023,27 @@
       "sourceId": "127"
     },
     {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "points": 12,
-      "played": 10,
-      "goalsFor": 23,
-      "goalsAgainst": 21,
-      "position": 14,
-      "recent": [
-        {
-          "id": "401884733",
-          "date": 1795357800000,
-          "home": "FC Augsburg",
-          "away": "Mainz 05",
-          "hg": 3,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Mainz 05",
-          "venue": "Casa",
-          "score": "3–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884744",
-          "date": 1794061800000,
-          "home": "RB Leipzig",
-          "away": "FC Augsburg",
-          "hg": 5,
-          "ag": 2,
-          "points": 0,
-          "opponent": "RB Leipzig",
-          "venue": "Fora",
-          "score": "2–5",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884751",
-          "date": 1793457000000,
-          "home": "FC Augsburg",
-          "away": "SC Freiburg",
-          "hg": 1,
-          "ag": 2,
-          "points": 0,
-          "opponent": "SC Freiburg",
-          "venue": "Casa",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884758",
-          "date": 1792848600000,
-          "home": "FC Augsburg",
-          "away": "Union Berlin",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Union Berlin",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884764",
-          "date": 1792243800000,
-          "home": "SV Elversberg",
-          "away": "FC Augsburg",
-          "hg": 4,
-          "ag": 3,
-          "points": 0,
-          "opponent": "SV Elversberg",
-          "venue": "Fora",
-          "score": "3–4",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884777",
-          "date": 1791639000000,
-          "home": "FC Augsburg",
-          "away": "Bayern Munich",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Bayern Munich",
-          "venue": "Casa",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884784",
-          "date": 1789824600000,
-          "home": "Werder Bremen",
-          "away": "FC Augsburg",
-          "hg": 3,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Werder Bremen",
-          "venue": "Fora",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884795",
-          "date": 1789219800000,
-          "home": "FC Augsburg",
-          "away": "Bayer Leverkusen",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Bayer Leverkusen",
-          "venue": "Casa",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884805",
-          "date": 1788708600000,
-          "home": "Eintracht Frankfurt",
-          "away": "FC Augsburg",
-          "hg": 1,
-          "ag": 4,
-          "points": 3,
-          "opponent": "Eintracht Frankfurt",
-          "venue": "Fora",
-          "score": "4–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884813",
-          "date": 1788103800000,
-          "home": "FC Augsburg",
-          "away": "Schalke 04",
-          "hg": 3,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Schalke 04",
-          "venue": "Casa",
-          "score": "3–0",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401884733",
-      "lastMatchDate": 1795357800000,
-      "sourceId": "3841"
-    },
-    {
       "id": 2663392116,
       "name": "TSG Hoffenheim",
       "points": 12,
-      "played": 10,
+      "played": 11,
       "goalsFor": 16,
-      "goalsAgainst": 18,
+      "goalsAgainst": 22,
       "position": 15,
       "recent": [
+        {
+          "id": "401884725",
+          "date": 1795969800000,
+          "home": "TSG Hoffenheim",
+          "away": "FC Augsburg",
+          "hg": 0,
+          "ag": 4,
+          "points": 0,
+          "opponent": "FC Augsburg",
+          "venue": "Casa",
+          "score": "0–4",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884734",
           "date": 1795271400000,
@@ -2147,23 +2160,10 @@
           "venue": "Casa",
           "score": "2–3",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884810",
-          "date": 1788010200000,
-          "home": "1. FC Köln",
-          "away": "TSG Hoffenheim",
-          "hg": 3,
-          "ag": 2,
-          "points": 0,
-          "opponent": "1. FC Köln",
-          "venue": "Fora",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884734",
-      "lastMatchDate": 1795271400000,
+      "lastMatchId": "401884725",
+      "lastMatchDate": 1795969800000,
       "sourceId": "7911"
     },
     {
