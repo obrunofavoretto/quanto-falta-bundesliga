@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T18:49:32.480630+00:00",
+  "fetchedAt": "2026-11-29T00:27:13.869692+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -56,7 +56,13 @@
       "id": 526996100,
       "name": "Eintracht Frankfurt",
       "sourceId": "125",
-      "completed": 10
+      "completed": 11
+    },
+    {
+      "id": 1136578140,
+      "name": "VfB Stuttgart",
+      "sourceId": "134",
+      "completed": 11
     },
     {
       "id": 4036969662,
@@ -69,12 +75,6 @@
       "name": "SC Paderborn",
       "sourceId": "3307",
       "completed": 11
-    },
-    {
-      "id": 1136578140,
-      "name": "VfB Stuttgart",
-      "sourceId": "134",
-      "completed": 10
     },
     {
       "id": 3512646441,
@@ -2897,8 +2897,40 @@
       ],
       "firstScorer": 3164154069,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884726",
+      "date": "2026-11-28T17:30Z",
+      "home": 1136578140,
+      "away": 526996100,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1136578140,
+          "minute": "42",
+          "bin": 2
+        },
+        {
+          "team": 526996100,
+          "minute": "45+2",
+          "bin": 3
+        },
+        {
+          "team": 1136578140,
+          "minute": "53",
+          "bin": 4
+        },
+        {
+          "team": 526996100,
+          "minute": "62",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 1136578140,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 95,
+  "completedMatches": 96,
   "excluded": []
 }

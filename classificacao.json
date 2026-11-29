@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T18:49:32.480630+00:00",
+  "fetchedAt": "2026-11-29T00:27:13.869692+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -70,12 +70,22 @@
     {
       "id": 526996100,
       "name": "Eintracht Frankfurt",
-      "points": 15,
-      "played": 10,
-      "goalsFor": 16,
-      "goalsAgainst": 20,
+      "points": 16,
+      "played": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 22,
       "position": 7,
       "sourceId": "125"
+    },
+    {
+      "id": 1136578140,
+      "name": "VfB Stuttgart",
+      "points": 14,
+      "played": 11,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "position": 8,
+      "sourceId": "134"
     },
     {
       "id": 4036969662,
@@ -84,7 +94,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 15,
-      "position": 8,
+      "position": 9,
       "sourceId": "122"
     },
     {
@@ -94,18 +104,8 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "position": 9,
-      "sourceId": "3307"
-    },
-    {
-      "id": 1136578140,
-      "name": "VfB Stuttgart",
-      "points": 13,
-      "played": 10,
-      "goalsFor": 15,
-      "goalsAgainst": 15,
       "position": 10,
-      "sourceId": "134"
+      "sourceId": "3307"
     },
     {
       "id": 3512646441,
