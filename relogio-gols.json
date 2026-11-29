@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:37:23.577557+00:00",
+  "fetchedAt": "2026-11-29T17:40:12.700556+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,13 +32,13 @@
       "id": 124371916,
       "name": "SC Freiburg",
       "sourceId": "126",
-      "completed": 10
+      "completed": 11
     },
     {
       "id": 940116287,
       "name": "RB Leipzig",
       "sourceId": "11420",
-      "completed": 10
+      "completed": 11
     },
     {
       "id": 3095395780,
@@ -2929,8 +2929,40 @@
       ],
       "firstScorer": 1136578140,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884724",
+      "date": "2026-11-29T14:30Z",
+      "home": 124371916,
+      "away": 940116287,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 124371916,
+          "minute": "11",
+          "bin": 0
+        },
+        {
+          "team": 124371916,
+          "minute": "43",
+          "bin": 2
+        },
+        {
+          "team": 940116287,
+          "minute": "53",
+          "bin": 4
+        },
+        {
+          "team": 940116287,
+          "minute": "90+3",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 124371916,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 96,
+  "completedMatches": 97,
   "excluded": []
 }

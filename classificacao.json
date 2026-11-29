@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:37:23.577557+00:00",
+  "fetchedAt": "2026-11-29T17:40:12.700556+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -30,20 +30,20 @@
     {
       "id": 124371916,
       "name": "SC Freiburg",
-      "points": 22,
-      "played": 10,
-      "goalsFor": 21,
-      "goalsAgainst": 10,
+      "points": 23,
+      "played": 11,
+      "goalsFor": 23,
+      "goalsAgainst": 12,
       "position": 3,
       "sourceId": "126"
     },
     {
       "id": 940116287,
       "name": "RB Leipzig",
-      "points": 21,
-      "played": 10,
-      "goalsFor": 32,
-      "goalsAgainst": 14,
+      "points": 22,
+      "played": 11,
+      "goalsFor": 34,
+      "goalsAgainst": 16,
       "position": 4,
       "sourceId": "11420"
     },
