@@ -1,12 +1,22 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-04T16:52:10.074764+00:00",
+  "fetchedAt": "2026-12-04T23:48:11.643177+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
   "sourceHistoryUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga?action=history",
   "teams": [
+    {
+      "id": 986778361,
+      "name": "Bayern Munich",
+      "points": 26,
+      "played": 12,
+      "goalsFor": 31,
+      "goalsAgainst": 10,
+      "position": 1,
+      "sourceId": "132"
+    },
     {
       "id": 1809002223,
       "name": "Borussia Dortmund",
@@ -14,18 +24,8 @@
       "played": 11,
       "goalsFor": 18,
       "goalsAgainst": 9,
-      "position": 1,
-      "sourceId": "124"
-    },
-    {
-      "id": 986778361,
-      "name": "Bayern Munich",
-      "points": 23,
-      "played": 11,
-      "goalsFor": 30,
-      "goalsAgainst": 10,
       "position": 2,
-      "sourceId": "132"
+      "sourceId": "124"
     },
     {
       "id": 124371916,
@@ -111,9 +111,9 @@
       "id": 1807905175,
       "name": "SC Paderborn",
       "points": 13,
-      "played": 11,
+      "played": 12,
       "goalsFor": 16,
-      "goalsAgainst": 16,
+      "goalsAgainst": 17,
       "position": 11,
       "sourceId": "3307"
     },

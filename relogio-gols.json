@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-04T16:52:10.074764+00:00",
+  "fetchedAt": "2026-12-04T23:48:11.643177+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -17,15 +17,15 @@
   ],
   "teams": [
     {
-      "id": 1809002223,
-      "name": "Borussia Dortmund",
-      "sourceId": "124",
-      "completed": 11
-    },
-    {
       "id": 986778361,
       "name": "Bayern Munich",
       "sourceId": "132",
+      "completed": 12
+    },
+    {
+      "id": 1809002223,
+      "name": "Borussia Dortmund",
+      "sourceId": "124",
       "completed": 11
     },
     {
@@ -80,7 +80,7 @@
       "id": 1807905175,
       "name": "SC Paderborn",
       "sourceId": "3307",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 3512646441,
@@ -3020,8 +3020,25 @@
       ],
       "firstScorer": 1809002223,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884718",
+      "date": "2026-12-04T19:30Z",
+      "home": 986778361,
+      "away": 1807905175,
+      "hg": 1,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 986778361,
+          "minute": "11",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 986778361,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 99,
+  "completedMatches": 100,
   "excluded": []
 }
