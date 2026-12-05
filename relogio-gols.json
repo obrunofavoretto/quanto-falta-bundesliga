@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T07:27:09.039699+00:00",
+  "fetchedAt": "2026-12-05T17:02:24.391169+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -23,28 +23,28 @@
       "completed": 12
     },
     {
+      "id": 3095395780,
+      "name": "Bayer Leverkusen",
+      "sourceId": "131",
+      "completed": 12
+    },
+    {
+      "id": 124371916,
+      "name": "SC Freiburg",
+      "sourceId": "126",
+      "completed": 12
+    },
+    {
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "sourceId": "124",
       "completed": 11
     },
     {
-      "id": 124371916,
-      "name": "SC Freiburg",
-      "sourceId": "126",
-      "completed": 11
-    },
-    {
       "id": 940116287,
       "name": "RB Leipzig",
       "sourceId": "11420",
-      "completed": 11
-    },
-    {
-      "id": 3095395780,
-      "name": "Bayer Leverkusen",
-      "sourceId": "131",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 2020950542,
@@ -53,16 +53,28 @@
       "completed": 11
     },
     {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "sourceId": "3841",
+      "completed": 12
+    },
+    {
+      "id": 3512646441,
+      "name": "Mainz 05",
+      "sourceId": "2950",
+      "completed": 12
+    },
+    {
       "id": 526996100,
       "name": "Eintracht Frankfurt",
       "sourceId": "125",
       "completed": 11
     },
     {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "sourceId": "3841",
-      "completed": 11
+      "id": 3829402270,
+      "name": "Hamburger SV",
+      "sourceId": "127",
+      "completed": 12
     },
     {
       "id": 1136578140,
@@ -74,7 +86,7 @@
       "id": 4036969662,
       "name": "1. FC Köln",
       "sourceId": "122",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 1807905175,
@@ -83,27 +95,15 @@
       "completed": 12
     },
     {
-      "id": 3512646441,
-      "name": "Mainz 05",
-      "sourceId": "2950",
-      "completed": 11
+      "id": 2663392116,
+      "name": "TSG Hoffenheim",
+      "sourceId": "7911",
+      "completed": 12
     },
     {
       "id": 456483115,
       "name": "SV Elversberg",
       "sourceId": "10388",
-      "completed": 11
-    },
-    {
-      "id": 3829402270,
-      "name": "Hamburger SV",
-      "sourceId": "127",
-      "completed": 11
-    },
-    {
-      "id": 2663392116,
-      "name": "TSG Hoffenheim",
-      "sourceId": "7911",
       "completed": 11
     },
     {
@@ -116,13 +116,13 @@
       "id": 3164154069,
       "name": "Union Berlin",
       "sourceId": "598",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 3705035320,
       "name": "Borussia Mönchengladbach",
       "sourceId": "268",
-      "completed": 11
+      "completed": 12
     }
   ],
   "matches": [
@@ -3037,8 +3037,143 @@
       ],
       "firstScorer": 986778361,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884712",
+      "date": "2026-12-05T14:30Z",
+      "home": 3164154069,
+      "away": 3829402270,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3829402270,
+          "minute": "17",
+          "bin": 1
+        },
+        {
+          "team": 3164154069,
+          "minute": "20",
+          "bin": 1
+        },
+        {
+          "team": 3829402270,
+          "minute": "90+2",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3829402270,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884713",
+      "date": "2026-12-05T14:30Z",
+      "home": 1882370810,
+      "away": 4036969662,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1882370810,
+          "minute": "75",
+          "bin": 5
+        },
+        {
+          "team": 1882370810,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 1882370810,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884715",
+      "date": "2026-12-05T14:30Z",
+      "home": 124371916,
+      "away": 2663392116,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 124371916,
+          "minute": "26",
+          "bin": 1
+        },
+        {
+          "team": 2663392116,
+          "minute": "37",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 124371916,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884716",
+      "date": "2026-12-05T14:30Z",
+      "home": 3095395780,
+      "away": 3705035320,
+      "hg": 3,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3705035320,
+          "minute": "4",
+          "bin": 0
+        },
+        {
+          "team": 3095395780,
+          "minute": "80",
+          "bin": 6
+        },
+        {
+          "team": 3095395780,
+          "minute": "89",
+          "bin": 6
+        },
+        {
+          "team": 3095395780,
+          "minute": "90+6",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3705035320,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884717",
+      "date": "2026-12-05T14:30Z",
+      "home": 940116287,
+      "away": 3512646441,
+      "hg": 1,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 3512646441,
+          "minute": "2",
+          "bin": 0
+        },
+        {
+          "team": 940116287,
+          "minute": "10",
+          "bin": 0
+        },
+        {
+          "team": 3512646441,
+          "minute": "82",
+          "bin": 6
+        },
+        {
+          "team": 3512646441,
+          "minute": "85",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3512646441,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 100,
+  "completedMatches": 105,
   "excluded": []
 }
