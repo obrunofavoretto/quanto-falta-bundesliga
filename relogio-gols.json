@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T17:02:24.391169+00:00",
+  "fetchedAt": "2026-12-05T23:07:37.470333+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -50,7 +50,13 @@
       "id": 2020950542,
       "name": "Werder Bremen",
       "sourceId": "137",
-      "completed": 11
+      "completed": 12
+    },
+    {
+      "id": 526996100,
+      "name": "Eintracht Frankfurt",
+      "sourceId": "125",
+      "completed": 12
     },
     {
       "id": 1882370810,
@@ -63,12 +69,6 @@
       "name": "Mainz 05",
       "sourceId": "2950",
       "completed": 12
-    },
-    {
-      "id": 526996100,
-      "name": "Eintracht Frankfurt",
-      "sourceId": "125",
-      "completed": 11
     },
     {
       "id": 3829402270,
@@ -3172,8 +3172,35 @@
       ],
       "firstScorer": 3512646441,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884714",
+      "date": "2026-12-05T17:30Z",
+      "home": 526996100,
+      "away": 2020950542,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2020950542,
+          "minute": "20",
+          "bin": 1
+        },
+        {
+          "team": 526996100,
+          "minute": "29",
+          "bin": 1
+        },
+        {
+          "team": 526996100,
+          "minute": "64",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2020950542,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 105,
+  "completedMatches": 106,
   "excluded": []
 }

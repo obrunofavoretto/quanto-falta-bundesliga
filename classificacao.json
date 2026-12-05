@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T17:02:24.391169+00:00",
+  "fetchedAt": "2026-12-05T23:07:37.470333+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -61,11 +61,21 @@
       "id": 2020950542,
       "name": "Werder Bremen",
       "points": 19,
-      "played": 11,
-      "goalsFor": 24,
-      "goalsAgainst": 18,
+      "played": 12,
+      "goalsFor": 25,
+      "goalsAgainst": 20,
       "position": 6,
       "sourceId": "137"
+    },
+    {
+      "id": 526996100,
+      "name": "Eintracht Frankfurt",
+      "points": 19,
+      "played": 12,
+      "goalsFor": 20,
+      "goalsAgainst": 23,
+      "position": 7,
+      "sourceId": "125"
     },
     {
       "id": 1882370810,
@@ -74,7 +84,7 @@
       "played": 12,
       "goalsFor": 29,
       "goalsAgainst": 21,
-      "position": 7,
+      "position": 8,
       "sourceId": "3841"
     },
     {
@@ -84,18 +94,8 @@
       "played": 12,
       "goalsFor": 24,
       "goalsAgainst": 24,
-      "position": 8,
-      "sourceId": "2950"
-    },
-    {
-      "id": 526996100,
-      "name": "Eintracht Frankfurt",
-      "points": 16,
-      "played": 11,
-      "goalsFor": 18,
-      "goalsAgainst": 22,
       "position": 9,
-      "sourceId": "125"
+      "sourceId": "2950"
     },
     {
       "id": 3829402270,
