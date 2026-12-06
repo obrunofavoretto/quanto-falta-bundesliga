@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T07:14:20.370585+00:00",
+  "fetchedAt": "2026-12-06T16:58:28.421855+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -16,6 +16,12 @@
     "90+"
   ],
   "teams": [
+    {
+      "id": 1809002223,
+      "name": "Borussia Dortmund",
+      "sourceId": "124",
+      "completed": 12
+    },
     {
       "id": 986778361,
       "name": "Bayern Munich",
@@ -33,12 +39,6 @@
       "name": "SC Freiburg",
       "sourceId": "126",
       "completed": 12
-    },
-    {
-      "id": 1809002223,
-      "name": "Borussia Dortmund",
-      "sourceId": "124",
-      "completed": 11
     },
     {
       "id": 940116287,
@@ -110,7 +110,7 @@
       "id": 2744851940,
       "name": "Schalke 04",
       "sourceId": "133",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 3164154069,
@@ -3199,8 +3199,25 @@
       ],
       "firstScorer": 2020950542,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884711",
+      "date": "2026-12-06T14:30Z",
+      "home": 2744851940,
+      "away": 1809002223,
+      "hg": 0,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1809002223,
+          "minute": "19",
+          "bin": 1
+        }
+      ],
+      "firstScorer": 1809002223,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 106,
+  "completedMatches": 107,
   "excluded": []
 }
