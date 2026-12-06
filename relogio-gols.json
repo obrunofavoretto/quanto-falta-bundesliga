@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T16:58:28.421855+00:00",
+  "fetchedAt": "2026-12-06T23:13:01.387760+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -71,6 +71,12 @@
       "completed": 12
     },
     {
+      "id": 456483115,
+      "name": "SV Elversberg",
+      "sourceId": "10388",
+      "completed": 12
+    },
+    {
       "id": 3829402270,
       "name": "Hamburger SV",
       "sourceId": "127",
@@ -80,7 +86,7 @@
       "id": 1136578140,
       "name": "VfB Stuttgart",
       "sourceId": "134",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 4036969662,
@@ -99,12 +105,6 @@
       "name": "TSG Hoffenheim",
       "sourceId": "7911",
       "completed": 12
-    },
-    {
-      "id": 456483115,
-      "name": "SV Elversberg",
-      "sourceId": "10388",
-      "completed": 11
     },
     {
       "id": 2744851940,
@@ -3216,8 +3216,55 @@
       ],
       "firstScorer": 1809002223,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884710",
+      "date": "2026-12-06T16:30Z",
+      "home": 456483115,
+      "away": 1136578140,
+      "hg": 5,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 456483115,
+          "minute": "13",
+          "bin": 0
+        },
+        {
+          "team": 456483115,
+          "minute": "19",
+          "bin": 1
+        },
+        {
+          "team": 456483115,
+          "minute": "41",
+          "bin": 2
+        },
+        {
+          "team": 456483115,
+          "minute": "72",
+          "bin": 5
+        },
+        {
+          "team": 1136578140,
+          "minute": "74",
+          "bin": 5
+        },
+        {
+          "team": 1136578140,
+          "minute": "76",
+          "bin": 6
+        },
+        {
+          "team": 456483115,
+          "minute": "79",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 456483115,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 107,
+  "completedMatches": 108,
   "excluded": []
 }
