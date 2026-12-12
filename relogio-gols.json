@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-11T20:41:50.135969+00:00",
+  "fetchedAt": "2026-12-12T10:57:46.549854+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -80,7 +80,7 @@
       "id": 3829402270,
       "name": "Hamburger SV",
       "sourceId": "127",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1136578140,
@@ -110,7 +110,7 @@
       "id": 2744851940,
       "name": "Schalke 04",
       "sourceId": "133",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3164154069,
@@ -3263,8 +3263,40 @@
       ],
       "firstScorer": 456483115,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884704",
+      "date": "2026-12-11T19:30Z",
+      "home": 3829402270,
+      "away": 2744851940,
+      "hg": 1,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2744851940,
+          "minute": "10",
+          "bin": 0
+        },
+        {
+          "team": 2744851940,
+          "minute": "11",
+          "bin": 0
+        },
+        {
+          "team": 2744851940,
+          "minute": "45+4",
+          "bin": 3
+        },
+        {
+          "team": 3829402270,
+          "minute": "83",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2744851940,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 108,
+  "completedMatches": 109,
   "excluded": []
 }

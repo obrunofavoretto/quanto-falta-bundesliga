@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-11T20:41:50.135969+00:00",
+  "fetchedAt": "2026-12-12T10:57:46.549854+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -229,13 +229,13 @@
       "id": 3829402270,
       "name": "Hamburger SV",
       "home": {
-        "played": 5,
+        "played": 6,
         "points": 10,
         "wins": 3,
         "draws": 1,
-        "losses": 1,
-        "goalsFor": 6,
-        "goalsAgainst": 7
+        "losses": 2,
+        "goalsFor": 7,
+        "goalsAgainst": 10
       },
       "away": {
         "played": 7,
@@ -348,13 +348,13 @@
         "goalsAgainst": 4
       },
       "away": {
-        "played": 6,
-        "points": 4,
-        "wins": 1,
+        "played": 7,
+        "points": 7,
+        "wins": 2,
         "draws": 1,
         "losses": 4,
-        "goalsFor": 6,
-        "goalsAgainst": 16
+        "goalsFor": 9,
+        "goalsAgainst": 17
       }
     },
     {
