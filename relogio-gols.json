@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T10:57:46.549854+00:00",
+  "fetchedAt": "2026-12-13T02:44:36.726141+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "sourceId": "124",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 986778361,
@@ -44,7 +44,13 @@
       "id": 940116287,
       "name": "RB Leipzig",
       "sourceId": "11420",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 526996100,
+      "name": "Eintracht Frankfurt",
+      "sourceId": "125",
+      "completed": 13
     },
     {
       "id": 2020950542,
@@ -53,27 +59,33 @@
       "completed": 12
     },
     {
-      "id": 526996100,
-      "name": "Eintracht Frankfurt",
-      "sourceId": "125",
-      "completed": 12
+      "id": 456483115,
+      "name": "SV Elversberg",
+      "sourceId": "10388",
+      "completed": 13
     },
     {
       "id": 1882370810,
       "name": "FC Augsburg",
       "sourceId": "3841",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 1136578140,
+      "name": "VfB Stuttgart",
+      "sourceId": "134",
+      "completed": 13
+    },
+    {
+      "id": 4036969662,
+      "name": "1. FC Köln",
+      "sourceId": "122",
+      "completed": 13
     },
     {
       "id": 3512646441,
       "name": "Mainz 05",
       "sourceId": "2950",
-      "completed": 12
-    },
-    {
-      "id": 456483115,
-      "name": "SV Elversberg",
-      "sourceId": "10388",
       "completed": 12
     },
     {
@@ -83,22 +95,10 @@
       "completed": 13
     },
     {
-      "id": 1136578140,
-      "name": "VfB Stuttgart",
-      "sourceId": "134",
-      "completed": 12
-    },
-    {
-      "id": 4036969662,
-      "name": "1. FC Köln",
-      "sourceId": "122",
-      "completed": 12
-    },
-    {
       "id": 1807905175,
       "name": "SC Paderborn",
       "sourceId": "3307",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 2663392116,
@@ -116,13 +116,13 @@
       "id": 3164154069,
       "name": "Union Berlin",
       "sourceId": "598",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3705035320,
       "name": "Borussia Mönchengladbach",
       "sourceId": "268",
-      "completed": 12
+      "completed": 13
     }
   ],
   "matches": [
@@ -3295,8 +3295,183 @@
       ],
       "firstScorer": 2744851940,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884701",
+      "date": "2026-12-12T14:30Z",
+      "home": 1807905175,
+      "away": 456483115,
+      "hg": 1,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 456483115,
+          "minute": "43",
+          "bin": 2
+        },
+        {
+          "team": 456483115,
+          "minute": "45+1",
+          "bin": 3
+        },
+        {
+          "team": 456483115,
+          "minute": "49",
+          "bin": 4
+        },
+        {
+          "team": 456483115,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 1807905175,
+          "minute": "81",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 456483115,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884703",
+      "date": "2026-12-12T14:30Z",
+      "home": 4036969662,
+      "away": 940116287,
+      "hg": 4,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 4036969662,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 4036969662,
+          "minute": "32",
+          "bin": 2
+        },
+        {
+          "team": 4036969662,
+          "minute": "36",
+          "bin": 2
+        },
+        {
+          "team": 940116287,
+          "minute": "45",
+          "bin": 2
+        },
+        {
+          "team": 4036969662,
+          "minute": "72",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 4036969662,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884708",
+      "date": "2026-12-12T14:30Z",
+      "home": 1136578140,
+      "away": 3164154069,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1136578140,
+          "minute": "37",
+          "bin": 2
+        },
+        {
+          "team": 1136578140,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 3164154069,
+          "minute": "75",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 1136578140,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884709",
+      "date": "2026-12-12T14:30Z",
+      "home": 1809002223,
+      "away": 1882370810,
+      "hg": 4,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1809002223,
+          "minute": "17",
+          "bin": 1
+        },
+        {
+          "team": 1809002223,
+          "minute": "27",
+          "bin": 1
+        },
+        {
+          "team": 1809002223,
+          "minute": "36",
+          "bin": 2
+        },
+        {
+          "team": 1809002223,
+          "minute": "41",
+          "bin": 2
+        },
+        {
+          "team": 1882370810,
+          "minute": "46",
+          "bin": 4
+        },
+        {
+          "team": 1882370810,
+          "minute": "69",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 1809002223,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884705",
+      "date": "2026-12-12T17:30Z",
+      "home": 3705035320,
+      "away": 526996100,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3705035320,
+          "minute": "6",
+          "bin": 0
+        },
+        {
+          "team": 526996100,
+          "minute": "36",
+          "bin": 2
+        },
+        {
+          "team": 3705035320,
+          "minute": "67",
+          "bin": 5
+        },
+        {
+          "team": 526996100,
+          "minute": "79",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3705035320,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 109,
+  "completedMatches": 114,
   "excluded": []
 }
