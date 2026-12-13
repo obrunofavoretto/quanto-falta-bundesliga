@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-13T02:44:36.726141+00:00",
+  "fetchedAt": "2026-12-13T17:24:14.339830+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -23,6 +23,12 @@
       "completed": 13
     },
     {
+      "id": 124371916,
+      "name": "SC Freiburg",
+      "sourceId": "126",
+      "completed": 13
+    },
+    {
       "id": 986778361,
       "name": "Bayern Munich",
       "sourceId": "132",
@@ -32,12 +38,6 @@
       "id": 3095395780,
       "name": "Bayer Leverkusen",
       "sourceId": "131",
-      "completed": 12
-    },
-    {
-      "id": 124371916,
-      "name": "SC Freiburg",
-      "sourceId": "126",
       "completed": 12
     },
     {
@@ -86,7 +86,7 @@
       "id": 3512646441,
       "name": "Mainz 05",
       "sourceId": "2950",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3829402270,
@@ -3470,8 +3470,45 @@
       ],
       "firstScorer": 3705035320,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884706",
+      "date": "2026-12-13T14:30Z",
+      "home": 3512646441,
+      "away": 124371916,
+      "hg": 1,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 3512646441,
+          "minute": "1",
+          "bin": 0
+        },
+        {
+          "team": 124371916,
+          "minute": "8",
+          "bin": 0
+        },
+        {
+          "team": 124371916,
+          "minute": "35",
+          "bin": 2
+        },
+        {
+          "team": 124371916,
+          "minute": "79",
+          "bin": 6
+        },
+        {
+          "team": 124371916,
+          "minute": "86",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3512646441,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 114,
+  "completedMatches": 115,
   "excluded": []
 }

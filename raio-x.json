@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-13T02:44:36.726141+00:00",
+  "fetchedAt": "2026-12-13T17:24:14.339830+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -151,13 +151,157 @@
       "sourceId": "124"
     },
     {
+      "id": 124371916,
+      "name": "SC Freiburg",
+      "points": 27,
+      "played": 13,
+      "goalsFor": 28,
+      "goalsAgainst": 14,
+      "position": 2,
+      "recent": [
+        {
+          "id": "401884706",
+          "date": 1797172200000,
+          "home": "Mainz 05",
+          "away": "SC Freiburg",
+          "hg": 1,
+          "ag": 4,
+          "points": 3,
+          "opponent": "Mainz 05",
+          "venue": "Fora",
+          "score": "4–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884715",
+          "date": 1796481000000,
+          "home": "SC Freiburg",
+          "away": "TSG Hoffenheim",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "TSG Hoffenheim",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884724",
+          "date": 1795962600000,
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "RB Leipzig",
+          "venue": "Casa",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884728",
+          "date": 1795271400000,
+          "home": "SV Elversberg",
+          "away": "SC Freiburg",
+          "hg": 0,
+          "ag": 1,
+          "points": 3,
+          "opponent": "SV Elversberg",
+          "venue": "Fora",
+          "score": "1–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884741",
+          "date": 1794155400000,
+          "home": "SC Freiburg",
+          "away": "Union Berlin",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Union Berlin",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884751",
+          "date": 1793457000000,
+          "home": "FC Augsburg",
+          "away": "SC Freiburg",
+          "hg": 1,
+          "ag": 2,
+          "points": 3,
+          "opponent": "FC Augsburg",
+          "venue": "Fora",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884759",
+          "date": 1792945800000,
+          "home": "SC Freiburg",
+          "away": "Bayern Munich",
+          "hg": 1,
+          "ag": 3,
+          "points": 0,
+          "opponent": "Bayern Munich",
+          "venue": "Casa",
+          "score": "1–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884771",
+          "date": 1792330200000,
+          "home": "Bayer Leverkusen",
+          "away": "SC Freiburg",
+          "hg": 2,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Bayer Leverkusen",
+          "venue": "Fora",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884778",
+          "date": 1791732600000,
+          "home": "SC Freiburg",
+          "away": "Schalke 04",
+          "hg": 2,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Schalke 04",
+          "venue": "Casa",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401884787",
+          "date": 1789824600000,
+          "home": "Eintracht Frankfurt",
+          "away": "SC Freiburg",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Eintracht Frankfurt",
+          "venue": "Fora",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401884706",
+      "lastMatchDate": 1797172200000,
+      "sourceId": "126"
+    },
+    {
       "id": 986778361,
       "name": "Bayern Munich",
       "points": 26,
       "played": 12,
       "goalsFor": 31,
       "goalsAgainst": 10,
-      "position": 2,
+      "position": 3,
       "recent": [
         {
           "id": "401884718",
@@ -301,7 +445,7 @@
       "played": 12,
       "goalsFor": 29,
       "goalsAgainst": 19,
-      "position": 3,
+      "position": 4,
       "recent": [
         {
           "id": "401884716",
@@ -437,150 +581,6 @@
       "lastMatchId": "401884716",
       "lastMatchDate": 1796481000000,
       "sourceId": "131"
-    },
-    {
-      "id": 124371916,
-      "name": "SC Freiburg",
-      "points": 24,
-      "played": 12,
-      "goalsFor": 24,
-      "goalsAgainst": 13,
-      "position": 4,
-      "recent": [
-        {
-          "id": "401884715",
-          "date": 1796481000000,
-          "home": "SC Freiburg",
-          "away": "TSG Hoffenheim",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "TSG Hoffenheim",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884724",
-          "date": 1795962600000,
-          "home": "SC Freiburg",
-          "away": "RB Leipzig",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "RB Leipzig",
-          "venue": "Casa",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884728",
-          "date": 1795271400000,
-          "home": "SV Elversberg",
-          "away": "SC Freiburg",
-          "hg": 0,
-          "ag": 1,
-          "points": 3,
-          "opponent": "SV Elversberg",
-          "venue": "Fora",
-          "score": "1–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884741",
-          "date": 1794155400000,
-          "home": "SC Freiburg",
-          "away": "Union Berlin",
-          "hg": 2,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Union Berlin",
-          "venue": "Casa",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884751",
-          "date": 1793457000000,
-          "home": "FC Augsburg",
-          "away": "SC Freiburg",
-          "hg": 1,
-          "ag": 2,
-          "points": 3,
-          "opponent": "FC Augsburg",
-          "venue": "Fora",
-          "score": "2–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884759",
-          "date": 1792945800000,
-          "home": "SC Freiburg",
-          "away": "Bayern Munich",
-          "hg": 1,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Bayern Munich",
-          "venue": "Casa",
-          "score": "1–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884771",
-          "date": 1792330200000,
-          "home": "Bayer Leverkusen",
-          "away": "SC Freiburg",
-          "hg": 2,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Bayer Leverkusen",
-          "venue": "Fora",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884778",
-          "date": 1791732600000,
-          "home": "SC Freiburg",
-          "away": "Schalke 04",
-          "hg": 2,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Schalke 04",
-          "venue": "Casa",
-          "score": "2–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884787",
-          "date": 1789824600000,
-          "home": "Eintracht Frankfurt",
-          "away": "SC Freiburg",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Eintracht Frankfurt",
-          "venue": "Fora",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884796",
-          "date": 1789219800000,
-          "home": "SC Freiburg",
-          "away": "Borussia Mönchengladbach",
-          "hg": 5,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Borussia Mönchengladbach",
-          "venue": "Casa",
-          "score": "5–0",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401884715",
-      "lastMatchDate": 1796481000000,
-      "sourceId": "126"
     },
     {
       "id": 940116287,
@@ -1594,11 +1594,24 @@
       "id": 3512646441,
       "name": "Mainz 05",
       "points": 16,
-      "played": 12,
-      "goalsFor": 24,
-      "goalsAgainst": 24,
+      "played": 13,
+      "goalsFor": 25,
+      "goalsAgainst": 28,
       "position": 12,
       "recent": [
+        {
+          "id": "401884706",
+          "date": 1797172200000,
+          "home": "Mainz 05",
+          "away": "SC Freiburg",
+          "hg": 1,
+          "ag": 4,
+          "points": 0,
+          "opponent": "SC Freiburg",
+          "venue": "Casa",
+          "score": "1–4",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884717",
           "date": 1796481000000,
@@ -1715,23 +1728,10 @@
           "venue": "Fora",
           "score": "4–3",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884794",
-          "date": 1789219800000,
-          "home": "Mainz 05",
-          "away": "Eintracht Frankfurt",
-          "hg": 1,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Eintracht Frankfurt",
-          "venue": "Casa",
-          "score": "1–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884717",
-      "lastMatchDate": 1796481000000,
+      "lastMatchId": "401884706",
+      "lastMatchDate": 1797172200000,
       "sourceId": "2950"
     },
     {
@@ -2601,17 +2601,17 @@
   ],
   "fixtures": [
     {
-      "id": "1809002223-986778361",
+      "id": "1809002223-124371916",
       "home": 1809002223,
-      "away": 986778361,
+      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "1809002223-124371916",
+      "id": "1809002223-986778361",
       "home": 1809002223,
-      "away": 124371916,
+      "away": 986778361,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -2681,9 +2681,81 @@
       "status": "pending"
     },
     {
-      "id": "986778361-3095395780",
-      "home": 986778361,
+      "id": "124371916-1809002223",
+      "home": 124371916,
+      "away": 1809002223,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-3095395780",
+      "home": 124371916,
       "away": 3095395780,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-526996100",
+      "home": 124371916,
+      "away": 526996100,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-456483115",
+      "home": 124371916,
+      "away": 456483115,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-1882370810",
+      "home": 124371916,
+      "away": 1882370810,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-1136578140",
+      "home": 124371916,
+      "away": 1136578140,
+      "date": 1797777000000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
+      "id": "124371916-4036969662",
+      "home": 124371916,
+      "away": 4036969662,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-3512646441",
+      "home": 124371916,
+      "away": 3512646441,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-3829402270",
+      "home": 124371916,
+      "away": 3829402270,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "124371916-1807905175",
+      "home": 124371916,
+      "away": 1807905175,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -2692,6 +2764,14 @@
       "id": "986778361-124371916",
       "home": 986778361,
       "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "986778361-3095395780",
+      "home": 986778361,
+      "away": 3095395780,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -2857,92 +2937,20 @@
       "status": "pending"
     },
     {
-      "id": "124371916-1809002223",
-      "home": 124371916,
-      "away": 1809002223,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-3095395780",
-      "home": 124371916,
-      "away": 3095395780,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-526996100",
-      "home": 124371916,
-      "away": 526996100,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-456483115",
-      "home": 124371916,
-      "away": 456483115,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-1882370810",
-      "home": 124371916,
-      "away": 1882370810,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-1136578140",
-      "home": 124371916,
-      "away": 1136578140,
-      "date": 1797777000000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "124371916-4036969662",
-      "home": 124371916,
-      "away": 4036969662,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-3512646441",
-      "home": 124371916,
-      "away": 3512646441,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-3829402270",
-      "home": 124371916,
-      "away": 3829402270,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "124371916-1807905175",
-      "home": 124371916,
-      "away": 1807905175,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
       "id": "940116287-1809002223",
       "home": 940116287,
       "away": 1809002223,
       "date": 1797701400000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
+    },
+    {
+      "id": "940116287-124371916",
+      "home": 940116287,
+      "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
     },
     {
       "id": "940116287-986778361",
@@ -2956,14 +2964,6 @@
       "id": "940116287-3095395780",
       "home": 940116287,
       "away": 3095395780,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "940116287-124371916",
-      "home": 940116287,
-      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3121,6 +3121,14 @@
       "status": "pending"
     },
     {
+      "id": "2020950542-124371916",
+      "home": 2020950542,
+      "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2020950542-986778361",
       "home": 2020950542,
       "away": 986778361,
@@ -3135,14 +3143,6 @@
       "date": 1797186600000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
-    },
-    {
-      "id": "2020950542-124371916",
-      "home": 2020950542,
-      "away": 124371916,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
     },
     {
       "id": "2020950542-526996100",
@@ -3369,6 +3369,14 @@
       "status": "pending"
     },
     {
+      "id": "1136578140-124371916",
+      "home": 1136578140,
+      "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "1136578140-986778361",
       "home": 1136578140,
       "away": 986778361,
@@ -3380,14 +3388,6 @@
       "id": "1136578140-3095395780",
       "home": 1136578140,
       "away": 3095395780,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1136578140-124371916",
-      "home": 1136578140,
-      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3465,17 +3465,17 @@
       "status": "pending"
     },
     {
-      "id": "4036969662-986778361",
+      "id": "4036969662-124371916",
       "home": 4036969662,
-      "away": 986778361,
+      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "4036969662-124371916",
+      "id": "4036969662-986778361",
       "home": 4036969662,
-      "away": 124371916,
+      "away": 986778361,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3543,14 +3543,6 @@
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
-    },
-    {
-      "id": "3512646441-124371916",
-      "home": 3512646441,
-      "away": 124371916,
-      "date": 1797172200000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
     },
     {
       "id": "3512646441-940116287",
@@ -3633,17 +3625,17 @@
       "status": "pending"
     },
     {
-      "id": "3829402270-3095395780",
+      "id": "3829402270-124371916",
       "home": 3829402270,
-      "away": 3095395780,
+      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3829402270-124371916",
+      "id": "3829402270-3095395780",
       "home": 3829402270,
-      "away": 124371916,
+      "away": 3095395780,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3793,17 +3785,17 @@
       "status": "pending"
     },
     {
-      "id": "2663392116-986778361",
-      "home": 2663392116,
-      "away": 986778361,
-      "date": 1797179400000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
       "id": "2663392116-124371916",
       "home": 2663392116,
       "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "2663392116-986778361",
+      "home": 2663392116,
+      "away": 986778361,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3881,17 +3873,17 @@
       "status": "pending"
     },
     {
-      "id": "2744851940-3095395780",
+      "id": "2744851940-124371916",
       "home": 2744851940,
-      "away": 3095395780,
+      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "2744851940-124371916",
+      "id": "2744851940-3095395780",
       "home": 2744851940,
-      "away": 124371916,
+      "away": 3095395780,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3969,6 +3961,14 @@
       "status": "scheduled"
     },
     {
+      "id": "3164154069-124371916",
+      "home": 3164154069,
+      "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3164154069-986778361",
       "home": 3164154069,
       "away": 986778361,
@@ -3980,14 +3980,6 @@
       "id": "3164154069-3095395780",
       "home": 3164154069,
       "away": 3095395780,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3164154069-124371916",
-      "home": 3164154069,
-      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4049,6 +4041,14 @@
       "status": "pending"
     },
     {
+      "id": "3705035320-124371916",
+      "home": 3705035320,
+      "away": 124371916,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3705035320-986778361",
       "home": 3705035320,
       "away": 986778361,
@@ -4060,14 +4060,6 @@
       "id": "3705035320-3095395780",
       "home": 3705035320,
       "away": 3095395780,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3705035320-124371916",
-      "home": 3705035320,
-      "away": 124371916,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"

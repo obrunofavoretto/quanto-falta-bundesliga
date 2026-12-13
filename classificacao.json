@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-13T02:44:36.726141+00:00",
+  "fetchedAt": "2026-12-13T17:24:14.339830+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,13 +18,23 @@
       "sourceId": "124"
     },
     {
+      "id": 124371916,
+      "name": "SC Freiburg",
+      "points": 27,
+      "played": 13,
+      "goalsFor": 28,
+      "goalsAgainst": 14,
+      "position": 2,
+      "sourceId": "126"
+    },
+    {
       "id": 986778361,
       "name": "Bayern Munich",
       "points": 26,
       "played": 12,
       "goalsFor": 31,
       "goalsAgainst": 10,
-      "position": 2,
+      "position": 3,
       "sourceId": "132"
     },
     {
@@ -34,18 +44,8 @@
       "played": 12,
       "goalsFor": 29,
       "goalsAgainst": 19,
-      "position": 3,
-      "sourceId": "131"
-    },
-    {
-      "id": 124371916,
-      "name": "SC Freiburg",
-      "points": 24,
-      "played": 12,
-      "goalsFor": 24,
-      "goalsAgainst": 13,
       "position": 4,
-      "sourceId": "126"
+      "sourceId": "131"
     },
     {
       "id": 940116287,
@@ -121,9 +121,9 @@
       "id": 3512646441,
       "name": "Mainz 05",
       "points": 16,
-      "played": 12,
-      "goalsFor": 24,
-      "goalsAgainst": 24,
+      "played": 13,
+      "goalsFor": 25,
+      "goalsAgainst": 28,
       "position": 12,
       "sourceId": "2950"
     },
