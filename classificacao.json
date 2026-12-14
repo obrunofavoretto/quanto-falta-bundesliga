@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-13T17:24:14.339830+00:00",
+  "fetchedAt": "2026-12-14T07:40:47.413808+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,34 +18,34 @@
       "sourceId": "124"
     },
     {
+      "id": 3095395780,
+      "name": "Bayer Leverkusen",
+      "points": 28,
+      "played": 13,
+      "goalsFor": 32,
+      "goalsAgainst": 19,
+      "position": 2,
+      "sourceId": "131"
+    },
+    {
       "id": 124371916,
       "name": "SC Freiburg",
       "points": 27,
       "played": 13,
       "goalsFor": 28,
       "goalsAgainst": 14,
-      "position": 2,
+      "position": 3,
       "sourceId": "126"
     },
     {
       "id": 986778361,
       "name": "Bayern Munich",
       "points": 26,
-      "played": 12,
-      "goalsFor": 31,
-      "goalsAgainst": 10,
-      "position": 3,
-      "sourceId": "132"
-    },
-    {
-      "id": 3095395780,
-      "name": "Bayer Leverkusen",
-      "points": 25,
-      "played": 12,
-      "goalsFor": 29,
-      "goalsAgainst": 19,
+      "played": 13,
+      "goalsFor": 32,
+      "goalsAgainst": 13,
       "position": 4,
-      "sourceId": "131"
+      "sourceId": "132"
     },
     {
       "id": 940116287,
@@ -71,9 +71,9 @@
       "id": 2020950542,
       "name": "Werder Bremen",
       "points": 19,
-      "played": 12,
+      "played": 13,
       "goalsFor": 25,
-      "goalsAgainst": 20,
+      "goalsAgainst": 23,
       "position": 7,
       "sourceId": "137"
     },
@@ -128,13 +128,23 @@
       "sourceId": "2950"
     },
     {
+      "id": 2663392116,
+      "name": "TSG Hoffenheim",
+      "points": 16,
+      "played": 13,
+      "goalsFor": 20,
+      "goalsAgainst": 24,
+      "position": 13,
+      "sourceId": "7911"
+    },
+    {
       "id": 3829402270,
       "name": "Hamburger SV",
       "points": 16,
       "played": 13,
       "goalsFor": 13,
       "goalsAgainst": 28,
-      "position": 13,
+      "position": 14,
       "sourceId": "127"
     },
     {
@@ -144,18 +154,8 @@
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 21,
-      "position": 14,
-      "sourceId": "3307"
-    },
-    {
-      "id": 2663392116,
-      "name": "TSG Hoffenheim",
-      "points": 13,
-      "played": 12,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
       "position": 15,
-      "sourceId": "7911"
+      "sourceId": "3307"
     },
     {
       "id": 2744851940,
