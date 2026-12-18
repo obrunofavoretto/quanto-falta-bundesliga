@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-18T19:39:31.209201+00:00",
+  "fetchedAt": "2026-12-18T23:33:46.490036+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,13 +18,23 @@
       "sourceId": "124"
     },
     {
+      "id": 986778361,
+      "name": "Bayern Munich",
+      "points": 29,
+      "played": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "position": 2,
+      "sourceId": "132"
+    },
+    {
       "id": 3095395780,
       "name": "Bayer Leverkusen",
       "points": 28,
       "played": 13,
       "goalsFor": 32,
       "goalsAgainst": 19,
-      "position": 2,
+      "position": 3,
       "sourceId": "131"
     },
     {
@@ -34,18 +44,8 @@
       "played": 13,
       "goalsFor": 28,
       "goalsAgainst": 14,
-      "position": 3,
-      "sourceId": "126"
-    },
-    {
-      "id": 986778361,
-      "name": "Bayern Munich",
-      "points": 26,
-      "played": 13,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
       "position": 4,
-      "sourceId": "132"
+      "sourceId": "126"
     },
     {
       "id": 940116287,
@@ -71,9 +71,9 @@
       "id": 2020950542,
       "name": "Werder Bremen",
       "points": 19,
-      "played": 13,
+      "played": 14,
       "goalsFor": 25,
-      "goalsAgainst": 23,
+      "goalsAgainst": 25,
       "position": 7,
       "sourceId": "137"
     },
