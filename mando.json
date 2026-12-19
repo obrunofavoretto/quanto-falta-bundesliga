@@ -1,10 +1,32 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T15:48:49.769004+00:00",
+  "fetchedAt": "2026-12-19T19:43:52.011428+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "teams": [
+    {
+      "id": 3095395780,
+      "name": "Bayer Leverkusen",
+      "home": {
+        "played": 7,
+        "points": 18,
+        "wins": 6,
+        "draws": 0,
+        "losses": 1,
+        "goalsFor": 21,
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 15,
+        "goalsAgainst": 13
+      }
+    },
     {
       "id": 1809002223,
       "name": "Borussia Dortmund",
@@ -18,13 +40,13 @@
         "goalsAgainst": 7
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 14,
         "wins": 4,
         "draws": 2,
-        "losses": 0,
+        "losses": 1,
         "goalsFor": 8,
-        "goalsAgainst": 4
+        "goalsAgainst": 6
       }
     },
     {
@@ -47,28 +69,6 @@
         "losses": 1,
         "goalsFor": 10,
         "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 3095395780,
-      "name": "Bayer Leverkusen",
-      "home": {
-        "played": 6,
-        "points": 15,
-        "wins": 5,
-        "draws": 0,
-        "losses": 1,
-        "goalsFor": 17,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 15,
-        "goalsAgainst": 13
       }
     },
     {
@@ -97,12 +97,12 @@
       "id": 940116287,
       "name": "RB Leipzig",
       "home": {
-        "played": 6,
-        "points": 15,
-        "wins": 5,
+        "played": 7,
+        "points": 18,
+        "wins": 6,
         "draws": 0,
         "losses": 1,
-        "goalsFor": 24,
+        "goalsFor": 26,
         "goalsAgainst": 5
       },
       "away": {
@@ -113,6 +113,50 @@
         "losses": 4,
         "goalsFor": 12,
         "goalsAgainst": 18
+      }
+    },
+    {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "home": {
+        "played": 8,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 1,
+        "goalsFor": 17,
+        "goalsAgainst": 10
+      },
+      "away": {
+        "played": 6,
+        "points": 6,
+        "wins": 2,
+        "draws": 0,
+        "losses": 4,
+        "goalsFor": 17,
+        "goalsAgainst": 17
+      }
+    },
+    {
+      "id": 456483115,
+      "name": "SV Elversberg",
+      "home": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 18,
+        "goalsAgainst": 12
+      },
+      "away": {
+        "played": 7,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 9,
+        "goalsAgainst": 16
       }
     },
     {
@@ -128,13 +172,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 7,
         "wins": 1,
         "draws": 4,
-        "losses": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 17
+        "losses": 3,
+        "goalsFor": 13,
+        "goalsAgainst": 21
       }
     },
     {
@@ -160,47 +204,25 @@
       }
     },
     {
-      "id": 456483115,
-      "name": "SV Elversberg",
+      "id": 4036969662,
+      "name": "1. FC Köln",
       "home": {
-        "played": 6,
-        "points": 12,
+        "played": 7,
+        "points": 14,
         "wins": 4,
-        "draws": 0,
-        "losses": 2,
-        "goalsFor": 17,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 7,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 9,
-        "goalsAgainst": 16
-      }
-    },
-    {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "home": {
-        "played": 7,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
+        "draws": 2,
         "losses": 1,
-        "goalsFor": 14,
-        "goalsAgainst": 8
+        "goalsFor": 16,
+        "goalsAgainst": 7
       },
       "away": {
-        "played": 6,
-        "points": 6,
-        "wins": 2,
-        "draws": 0,
+        "played": 7,
+        "points": 3,
+        "wins": 0,
+        "draws": 3,
         "losses": 4,
-        "goalsFor": 17,
-        "goalsAgainst": 17
+        "goalsFor": 6,
+        "goalsAgainst": 13
       }
     },
     {
@@ -226,38 +248,16 @@
       }
     },
     {
-      "id": 4036969662,
-      "name": "1. FC Köln",
-      "home": {
-        "played": 7,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 1,
-        "goalsFor": 16,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 6,
-        "points": 2,
-        "wins": 0,
-        "draws": 2,
-        "losses": 4,
-        "goalsFor": 4,
-        "goalsAgainst": 11
-      }
-    },
-    {
       "id": 3512646441,
       "name": "Mainz 05",
       "home": {
-        "played": 7,
-        "points": 4,
+        "played": 8,
+        "points": 5,
         "wins": 1,
-        "draws": 1,
+        "draws": 2,
         "losses": 5,
-        "goalsFor": 10,
-        "goalsAgainst": 17
+        "goalsFor": 12,
+        "goalsAgainst": 19
       },
       "away": {
         "played": 6,
@@ -267,6 +267,28 @@
         "losses": 2,
         "goalsFor": 15,
         "goalsAgainst": 11
+      }
+    },
+    {
+      "id": 3829402270,
+      "name": "Hamburger SV",
+      "home": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 7,
+        "goalsAgainst": 10
+      },
+      "away": {
+        "played": 8,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 7,
+        "goalsAgainst": 19
       }
     },
     {
@@ -292,28 +314,6 @@
       }
     },
     {
-      "id": 3829402270,
-      "name": "Hamburger SV",
-      "home": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 7,
-        "goalsAgainst": 10
-      },
-      "away": {
-        "played": 7,
-        "points": 6,
-        "wins": 2,
-        "draws": 0,
-        "losses": 5,
-        "goalsFor": 6,
-        "goalsAgainst": 18
-      }
-    },
-    {
       "id": 1807905175,
       "name": "SC Paderborn",
       "home": {
@@ -326,13 +326,13 @@
         "goalsAgainst": 11
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 2,
-        "goalsAgainst": 10
+        "losses": 4,
+        "goalsFor": 4,
+        "goalsAgainst": 13
       }
     },
     {

@@ -1,20 +1,30 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T15:48:49.769004+00:00",
+  "fetchedAt": "2026-12-19T19:43:52.011428+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
   "sourceHistoryUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga?action=history",
   "teams": [
     {
+      "id": 3095395780,
+      "name": "Bayer Leverkusen",
+      "points": 31,
+      "played": 14,
+      "goalsFor": 36,
+      "goalsAgainst": 20,
+      "position": 1,
+      "sourceId": "131"
+    },
+    {
       "id": 1809002223,
       "name": "Borussia Dortmund",
       "points": 30,
-      "played": 13,
+      "played": 14,
       "goalsFor": 23,
-      "goalsAgainst": 11,
-      "position": 1,
+      "goalsAgainst": 13,
+      "position": 2,
       "sourceId": "124"
     },
     {
@@ -24,18 +34,8 @@
       "played": 14,
       "goalsFor": 34,
       "goalsAgainst": 13,
-      "position": 2,
-      "sourceId": "132"
-    },
-    {
-      "id": 3095395780,
-      "name": "Bayer Leverkusen",
-      "points": 28,
-      "played": 13,
-      "goalsFor": 32,
-      "goalsAgainst": 19,
       "position": 3,
-      "sourceId": "131"
+      "sourceId": "132"
     },
     {
       "id": 124371916,
@@ -50,21 +50,41 @@
     {
       "id": 940116287,
       "name": "RB Leipzig",
-      "points": 22,
-      "played": 13,
-      "goalsFor": 36,
+      "points": 25,
+      "played": 14,
+      "goalsFor": 38,
       "goalsAgainst": 23,
       "position": 5,
       "sourceId": "11420"
     },
     {
+      "id": 1882370810,
+      "name": "FC Augsburg",
+      "points": 21,
+      "played": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 27,
+      "position": 6,
+      "sourceId": "3841"
+    },
+    {
+      "id": 456483115,
+      "name": "SV Elversberg",
+      "points": 20,
+      "played": 14,
+      "goalsFor": 27,
+      "goalsAgainst": 28,
+      "position": 7,
+      "sourceId": "10388"
+    },
+    {
       "id": 526996100,
       "name": "Eintracht Frankfurt",
       "points": 20,
-      "played": 13,
-      "goalsFor": 22,
-      "goalsAgainst": 25,
-      "position": 6,
+      "played": 14,
+      "goalsFor": 23,
+      "goalsAgainst": 29,
+      "position": 8,
       "sourceId": "125"
     },
     {
@@ -74,28 +94,18 @@
       "played": 14,
       "goalsFor": 25,
       "goalsAgainst": 25,
-      "position": 7,
+      "position": 9,
       "sourceId": "137"
     },
     {
-      "id": 456483115,
-      "name": "SV Elversberg",
-      "points": 19,
-      "played": 13,
-      "goalsFor": 26,
-      "goalsAgainst": 27,
-      "position": 8,
-      "sourceId": "10388"
-    },
-    {
-      "id": 1882370810,
-      "name": "FC Augsburg",
-      "points": 18,
-      "played": 13,
-      "goalsFor": 31,
-      "goalsAgainst": 25,
-      "position": 9,
-      "sourceId": "3841"
+      "id": 4036969662,
+      "name": "1. FC Köln",
+      "points": 17,
+      "played": 14,
+      "goalsFor": 22,
+      "goalsAgainst": 20,
+      "position": 10,
+      "sourceId": "122"
     },
     {
       "id": 1136578140,
@@ -104,28 +114,28 @@
       "played": 13,
       "goalsFor": 21,
       "goalsAgainst": 23,
-      "position": 10,
-      "sourceId": "134"
-    },
-    {
-      "id": 4036969662,
-      "name": "1. FC Köln",
-      "points": 16,
-      "played": 13,
-      "goalsFor": 20,
-      "goalsAgainst": 18,
       "position": 11,
-      "sourceId": "122"
+      "sourceId": "134"
     },
     {
       "id": 3512646441,
       "name": "Mainz 05",
-      "points": 16,
-      "played": 13,
-      "goalsFor": 25,
-      "goalsAgainst": 28,
+      "points": 17,
+      "played": 14,
+      "goalsFor": 27,
+      "goalsAgainst": 30,
       "position": 12,
       "sourceId": "2950"
+    },
+    {
+      "id": 3829402270,
+      "name": "Hamburger SV",
+      "points": 17,
+      "played": 14,
+      "goalsFor": 14,
+      "goalsAgainst": 29,
+      "position": 13,
+      "sourceId": "127"
     },
     {
       "id": 2663392116,
@@ -134,26 +144,16 @@
       "played": 13,
       "goalsFor": 20,
       "goalsAgainst": 24,
-      "position": 13,
-      "sourceId": "7911"
-    },
-    {
-      "id": 3829402270,
-      "name": "Hamburger SV",
-      "points": 16,
-      "played": 13,
-      "goalsFor": 13,
-      "goalsAgainst": 28,
       "position": 14,
-      "sourceId": "127"
+      "sourceId": "7911"
     },
     {
       "id": 1807905175,
       "name": "SC Paderborn",
       "points": 13,
-      "played": 13,
-      "goalsFor": 17,
-      "goalsAgainst": 21,
+      "played": 14,
+      "goalsFor": 19,
+      "goalsAgainst": 24,
       "position": 15,
       "sourceId": "3307"
     },
