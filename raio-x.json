@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T10:37:56.601190+00:00",
+  "fetchedAt": "2026-12-19T15:48:49.769004+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -2780,9 +2780,9 @@
       "id": "3095395780-526996100",
       "home": 3095395780,
       "away": 526996100,
-      "date": 1797690600000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "3095395780-2020950542",
@@ -3236,9 +3236,9 @@
       "id": "456483115-3829402270",
       "home": 456483115,
       "away": 3829402270,
-      "date": 1797690600000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "456483115-1807905175",
@@ -3340,9 +3340,9 @@
       "id": "1882370810-1807905175",
       "home": 1882370810,
       "away": 1807905175,
-      "date": 1797690600000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "1882370810-3705035320",
@@ -3564,9 +3564,9 @@
       "id": "3512646441-4036969662",
       "home": 3512646441,
       "away": 4036969662,
-      "date": 1797690600000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "3512646441-2663392116",
