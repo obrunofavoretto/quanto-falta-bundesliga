@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T14:21:35.083524+00:00",
+  "fetchedAt": "2026-12-20T19:14:30.675874+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -25,6 +25,28 @@
         "losses": 2,
         "goalsFor": 15,
         "goalsAgainst": 13
+      }
+    },
+    {
+      "id": 124371916,
+      "name": "SC Freiburg",
+      "home": {
+        "played": 8,
+        "points": 17,
+        "wins": 5,
+        "draws": 2,
+        "losses": 1,
+        "goalsFor": 19,
+        "goalsAgainst": 9
+      },
+      "away": {
+        "played": 6,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 11,
+        "goalsAgainst": 6
       }
     },
     {
@@ -69,28 +91,6 @@
         "losses": 1,
         "goalsFor": 10,
         "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 124371916,
-      "name": "SC Freiburg",
-      "home": {
-        "played": 7,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 1,
-        "goalsFor": 17,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 11,
-        "goalsAgainst": 6
       }
     },
     {
@@ -204,6 +204,28 @@
       }
     },
     {
+      "id": 2663392116,
+      "name": "TSG Hoffenheim",
+      "home": {
+        "played": 7,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 3,
+        "goalsFor": 14,
+        "goalsAgainst": 13
+      },
+      "away": {
+        "played": 7,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 11,
+        "goalsAgainst": 12
+      }
+    },
+    {
       "id": 4036969662,
       "name": "1. FC Köln",
       "home": {
@@ -223,28 +245,6 @@
         "losses": 4,
         "goalsFor": 6,
         "goalsAgainst": 13
-      }
-    },
-    {
-      "id": 1136578140,
-      "name": "VfB Stuttgart",
-      "home": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 7,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 10,
-        "goalsAgainst": 15
       }
     },
     {
@@ -270,6 +270,28 @@
       }
     },
     {
+      "id": 1136578140,
+      "name": "VfB Stuttgart",
+      "home": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 11,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 8,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 11,
+        "goalsAgainst": 17
+      }
+    },
+    {
       "id": 3829402270,
       "name": "Hamburger SV",
       "home": {
@@ -289,28 +311,6 @@
         "losses": 5,
         "goalsFor": 7,
         "goalsAgainst": 19
-      }
-    },
-    {
-      "id": 2663392116,
-      "name": "TSG Hoffenheim",
-      "home": {
-        "played": 7,
-        "points": 12,
-        "wins": 4,
-        "draws": 0,
-        "losses": 3,
-        "goalsFor": 14,
-        "goalsAgainst": 13
-      },
-      "away": {
-        "played": 6,
-        "points": 4,
-        "wins": 1,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 6,
-        "goalsAgainst": 11
       }
     },
     {
@@ -361,13 +361,13 @@
       "id": 3164154069,
       "name": "Union Berlin",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 14
+        "losses": 4,
+        "goalsFor": 9,
+        "goalsAgainst": 19
       },
       "away": {
         "played": 6,
