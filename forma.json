@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:14:30.675874+00:00",
+  "fetchedAt": "2026-12-20T23:21:52.624132+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -2169,12 +2169,25 @@
     {
       "id": 2744851940,
       "name": "Schalke 04",
-      "points": 10,
-      "played": 13,
-      "goalsFor": 9,
-      "goalsAgainst": 21,
+      "points": 13,
+      "played": 14,
+      "goalsFor": 11,
+      "goalsAgainst": 22,
       "position": 16,
       "recent": [
+        {
+          "id": "401884693",
+          "date": 1797791400000,
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "hg": 2,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Borussia Mönchengladbach",
+          "venue": "Casa",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884704",
           "date": 1797017400000,
@@ -2291,23 +2304,10 @@
           "venue": "Fora",
           "score": "1–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884783",
-          "date": 1789918200000,
-          "home": "Schalke 04",
-          "away": "SV Elversberg",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "SV Elversberg",
-          "venue": "Casa",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884704",
-      "lastMatchDate": 1797017400000,
+      "lastMatchId": "401884693",
+      "lastMatchDate": 1797791400000,
       "sourceId": "133"
     },
     {
@@ -2458,11 +2458,24 @@
       "id": 3705035320,
       "name": "Borussia Mönchengladbach",
       "points": 6,
-      "played": 13,
-      "goalsFor": 18,
-      "goalsAgainst": 34,
+      "played": 14,
+      "goalsFor": 19,
+      "goalsAgainst": 36,
       "position": 18,
       "recent": [
+        {
+          "id": "401884693",
+          "date": 1797791400000,
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "hg": 2,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Schalke 04",
+          "venue": "Fora",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401884705",
           "date": 1797096600000,
@@ -2579,23 +2592,10 @@
           "venue": "Fora",
           "score": "1–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401884786",
-          "date": 1789824600000,
-          "home": "Borussia Mönchengladbach",
-          "away": "Mainz 05",
-          "hg": 3,
-          "ag": 4,
-          "points": 0,
-          "opponent": "Mainz 05",
-          "venue": "Casa",
-          "score": "3–4",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401884705",
-      "lastMatchDate": 1797096600000,
+      "lastMatchId": "401884693",
+      "lastMatchDate": 1797791400000,
       "sourceId": "268"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:14:30.675874+00:00",
+  "fetchedAt": "2026-12-20T23:21:52.624132+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -339,13 +339,13 @@
       "id": 2744851940,
       "name": "Schalke 04",
       "home": {
-        "played": 6,
-        "points": 3,
-        "wins": 0,
+        "played": 7,
+        "points": 6,
+        "wins": 1,
         "draws": 3,
         "losses": 3,
-        "goalsFor": 0,
-        "goalsAgainst": 4
+        "goalsFor": 2,
+        "goalsAgainst": 5
       },
       "away": {
         "played": 7,
@@ -392,13 +392,13 @@
         "goalsAgainst": 13
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 4,
         "wins": 1,
         "draws": 1,
-        "losses": 5,
-        "goalsFor": 9,
-        "goalsAgainst": 21
+        "losses": 6,
+        "goalsFor": 10,
+        "goalsAgainst": 23
       }
     }
   ]

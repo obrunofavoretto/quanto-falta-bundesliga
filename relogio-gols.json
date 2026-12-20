@@ -1,7 +1,7 @@
 {
   "league": "ger-bundesliga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:14:30.675874+00:00",
+  "fetchedAt": "2026-12-20T23:21:52.624132+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ger.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -110,7 +110,7 @@
       "id": 2744851940,
       "name": "Schalke 04",
       "sourceId": "133",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 3164154069,
@@ -122,7 +122,7 @@
       "id": 3705035320,
       "name": "Borussia Mönchengladbach",
       "sourceId": "268",
-      "completed": 13
+      "completed": 14
     }
   ],
   "matches": [
@@ -3807,8 +3807,35 @@
       ],
       "firstScorer": 2663392116,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401884693",
+      "date": "2026-12-20T18:30Z",
+      "home": 2744851940,
+      "away": 3705035320,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2744851940,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 3705035320,
+          "minute": "50",
+          "bin": 4
+        },
+        {
+          "team": 2744851940,
+          "minute": "90+4",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 2744851940,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 125,
+  "completedMatches": 126,
   "excluded": []
 }
